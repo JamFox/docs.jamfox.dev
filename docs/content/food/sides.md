@@ -94,6 +94,46 @@ Mix everything and season to taste.
 - Adjust the spices to taste.
 - Butter beans cooked in beer with fennel seeds and ginger are a nice variation.
 
+## Air Fries
+
+[Chris Young recipe](https://www.youtube.com/watch?v=yw--NLjZBNk)
+
+!!! abstract inline "Ingredients"
+    - Fries (avoid modified starches labeled like "extra-crispy")
+    - Water, for soaking
+    - Oil or fat
+    - Salt
+
+General tips:
+
+- "Extra-crispy" fries may have trouble forming the proto-crust from the shaking step as it may prevent smaller bits from clinging to the fries.
+- Shaking should look almost like mashed, but still hold a general fries shape. These messed up bits give the extra crunch.
+- Larger fries usually work better and easier to achieve the perfect soft inside but cruncy outside.
+
+**Thicker Fries Instructions:**
+
+1. Soak the fries in a box, for 1 minute, or just until the outer edge is softened a bit.
+2. Drain the water.
+3. Shake in a plastic box for 30 seconds, or until the soft bits are roughened up and the fries look quite messed up, but still hold a general shape.
+4. Microwave for 5 minutes. You can blanche instead, but that is harder to get right.
+5. Air fry for 15 minutes at 205°C.
+6. Dress with oil or fat, and salt, then let cool for 1 minute.
+
+**Thinner Fries Instructions:**
+
+1. Soak the fries in a box, for 1 minute, or just until the outer edge is softened a bit.
+2. Microwave for 5 minutes. You can blanche instead, but that is harder to get right.
+3. Shake in a plastic box for 30 seconds, or until the soft bits are roughened up and the fries look quite messed up, but still hold a general shape.
+4. Air fry for 18 minutes at 205°C.
+5. Dress with oil or fat, and salt, then let cool for 3 minutes.
+
+**Thinnest Fries Instructions:**
+
+1. Soak the fries in a box, for 1 minute, or just until the outer edge is softened a bit.
+2. Microwave for 30 seconds. You can blanche instead, but that is harder to get right.
+3. Air fry for 18 minutes at 205°C.
+4. Dress with oil or fat, and salt, then let cool for 3 minutes.
+
 ## Soy Butter French Fries
 
 From [Chefs Labo](https://www.chefslabo.com/)
