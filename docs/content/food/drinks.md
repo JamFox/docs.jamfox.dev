@@ -20,6 +20,8 @@ Collection of my favorite drinks.
 - [Carmenere "Arao" - Clos de Luz (2019)](https://www.vivino.com/en/clos-de-luz-arao-carmenere-cachapoal/w/6415759)
 - Bodega Murga - Agathodemon
 - Oxalis Huatata
+- Trentino Rosso - Mori Vecio: great strong body, fun pepper that can be amplified with a colder temp.
+- Xarel-Lo - Can Sumoi: fun, brighter, but not 'light', interesting
 
 ### White wine
 
@@ -66,10 +68,12 @@ Collection of my favorite drinks.
 ### Sparkling wine
 
 - Cantina Sociale Trento - Santacolomba Brut Nature: with fondue, leaves incredible aftertastes
+- Chardonnay (non-alcoholic), Chavin: balanced NA, great aftertaste
 
 ### Champagne
 
 - Michel Gonet Blanc de Blancs, Grand Cru Coeur de Mesnil, Champagne, France 2010 (just regular perfect champagne)
+- Champane, Léguillette Romelot
 
 ## Cider
 
@@ -290,17 +294,29 @@ Dutch whisky:
 
 ### Summer, palm trees and beach vibes
 
-**[Kitty Highball](https://youtu.be/0HGtsSff7LI)**:
+#### [Kitty Highball](https://youtu.be/0HGtsSff7LI)
 
 - 2oz (60ml) Red Wine
 - .75oz (22.5ml) Ginger Syrup
 - .5oz (15ml) Lime Juice
 - Top Soda Water or Ginger Beer
 
-### Pourover Spritz
+#### Pourover Spritz
 
 - 90ml club soda
 - 60ml pourover (w/ 1:15 ratio)
 - 20ml Campari
 
 Note: balance club soda and pourover according to coffee tasting notes and coffee/water ratio
+
+#### Piña Colada
+
+- 200g of Ice (or less if other ingredients are less concentrated)
+- 45 ml. Creme of Coconut
+- 45 ml. Pineapple Juice
+- 50g Fresh Pineapple Chunk
+- 45 ml. Rum
+
+Blend till frappe'd
+
+Tip: make sure coconut and pineapple juice are quite strong and concentrated, otherwise it can be quite light.
