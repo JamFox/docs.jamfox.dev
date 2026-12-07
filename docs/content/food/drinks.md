@@ -22,6 +22,7 @@ Collection of my favorite drinks.
 - Oxalis Huatata
 - Trentino Rosso - Mori Vecio: great strong body, fun pepper that can be amplified with a colder temp.
 - Xarel-Lo - Can Sumoi: fun, brighter, but not 'light', interesting
+- Gnista - Red Italian Style (proxy wine, non-alcoholic): great with tomato/tomato-base foods, or meat forward dishes.
 
 ### White wine
 
