@@ -70,6 +70,7 @@ icon: lucide/notebook-pen
 - [Typology Central Wiki](https://www.typologycentral.com/wiki/index.php/Typology_Central_Wiki_Main_Page#The_Enneagram_Types_-_Profile_Descriptions): One of the few *useful* dives into enneagrams, redefines the popular "personality types" into "root problem types".
 - [The Acceleration of Addictiveness](https://www.paulgraham.com/addiction.html) - Paul Graham and [Addiction alloys](https://internettalk.xyz/blog/addiction-alloys) - Internet Talk
 - [Culture Is the Mass-Synchronization of Framings](https://aethermug.com/posts/culture-is-the-mass-synchronization-of-framings) - Marco Giancotti on Aether Mug
+- [The Psychology of Human Misjudgment](https://fs.blog/great-talks/psychology-human-misjudgment/) - Charlie Munger: Twenty-five standard causes of human misjudgment.
 
 ### Parenting
 
