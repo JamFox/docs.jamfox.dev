@@ -45,6 +45,7 @@ icon: lucide/notebook-pen
 - [I Tried to Become More Awake in 7 Days... Heraclitus Was Right](https://www.youtube.com/watch?v=sFuf1X26268) - alfsvoid: being more present/awake, disposition of self and alignment, thinking about thinking and more.
 - [A Philosopher’s One-Word Theory to Explain Why the World Feels So Weird](https://www.derekthompson.org/p/a-philosophers-one-word-theory-to) - Derek Thompson: How it came to be that we seem to have an implicit theory of attention that treats it as a resource to manage top-down, and how that has led as away from our local context(s).
 - ["There is no meaning crisis" with James Croft](https://www.youtube.com/watch?v=-3F9uZEDWUA) - Unsolicited Advice podcast/interview: Perhaps having meaning crisis *is* the human condition.
+- [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can) - Adam Mastroianni (Experimental History): On remembering what's important and linking that to media we choose to experience.
 
 ### Psychology
 
