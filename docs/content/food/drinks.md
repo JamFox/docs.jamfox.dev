@@ -116,6 +116,7 @@ Scotch whisky:
 
 - Richmore blended (non-offensive, simple)
 - Balvenie 14 year Caribbean Cask (from calm to a agressive sharpness)
+- Balvenie French Oak 16 (from delicate to strong unique smoky aftertaste)
 
 Japanese whisky:
 
@@ -162,7 +163,10 @@ Dutch whisky:
 - Juniperium Sloe Gin 
 - Peninuki Raspberry Gin: raspberry notes taken to campari/whisky style bitterness
 - Bertha’s Revenge Irish Milk Gin: creamy unexpected blanaced madness
-- Del Professore Gin - either Gin à La Madame or Monsieur
+- Del Professore Madame: neat or as GT, probably the best balanced gin ever
+- Del Professore Monsieur: wonderful as cocktails as it punches through anything
+- Del Professore Crocodile: neat only, explosive complexity, layered peppers
+- Panda Gin: great balanced package, wonderful for simple GT
 
 ## Akvavit or aquavit
 
