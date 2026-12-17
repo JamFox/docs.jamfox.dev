@@ -71,6 +71,7 @@ icon: lucide/notebook-pen
 - [The Acceleration of Addictiveness](https://www.paulgraham.com/addiction.html) - Paul Graham and [Addiction alloys](https://internettalk.xyz/blog/addiction-alloys) - Internet Talk
 - [Culture Is the Mass-Synchronization of Framings](https://aethermug.com/posts/culture-is-the-mass-synchronization-of-framings) - Marco Giancotti on Aether Mug
 - [The Psychology of Human Misjudgment](https://fs.blog/great-talks/psychology-human-misjudgment/) - Charlie Munger: Twenty-five standard causes of human misjudgment.
+- [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) by Abi Olvera and it's [HN thread](https://news.ycombinator.com/item?id=50861500) and [Independent Diplomat](https://hurstpublishers.com/book/independent-diplomat/) by Carne Ross and [Secrets: A Memoir of Vietnam and the Pentagon Papers](https://www.ellsberg.net/secrets-a-memoir-of-vietnam-and-the-pentagon-papers/) by Daniel Ellsberg
 
 ### Parenting
 
