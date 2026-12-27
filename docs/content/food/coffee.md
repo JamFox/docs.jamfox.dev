@@ -31,6 +31,8 @@ Best of the best:
 - Santa - Mexico Ameca washed: middle taste pleasantly bitter bias, turns smoothly over to fruity acidity, stronger but creamy body
 - Paper Mill - Lot 20 Orange Kenya koji orange co-ferment: amazing marriage of typical koji/fermented taste profile with added orange nuance
 - [Südseite](https://suedseite.coffee/) - The Fermentation Project from James Hoffmann & Lucia Solis, Guatemala, Wild Fermentation
+- [Lykke](https://www.lykkegardar.se/) - SNÖVATTEN: perfectly balanced, the most centered filter coffee I have tasted.
+- [Lykke](https://www.lykkegardar.se/) - OJ!: dark-ish taste notes taken to their absolute limit in the filtered expression, strong funky Estonian dark bread notes.
 
 Emergency:
 
