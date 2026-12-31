@@ -1,0 +1,10 @@
+---
+title: "Radio"
+icon: lucide/radio
+---
+
+USB in radio does not stand for Universal Serial Bus. It stands for Upper Sideband. Way back when, amateur radio operators used AM (Amplitude Modulation). AM wastes a considerable amount of transmitting power on the carrier, which doesn't actually carry any audio information, and duplicates the audio information across two sidebands (one above and one below the carrier). To improve efficiency, USB and LSB (Lower Sideband) were developed. Rather than transmitting the carrier and both sidebands, SSB (Single Sideband) suppresses the carrier and transmits just one of the two sidebands. This means considerably less power is wasted, and the transmission occupies roughly half the bandwidth of conventional AM. The result is more efficient use of transmitter power and radio spectrum, which is particularly useful for long-distance communications. The downside is that SSB requires more sophisticated equipment to transmit and receive, and generally doesn't offer the same audio fidelity as FM broadcasting. This is why commercial radio stations favour FM, where high-quality audio is more important than the power and bandwidth savings offered by SSB. 
+
+You can see other modes such as LSB, AM, CW, FM(WFM, NFM). These are all just different ways to transmit stuff. CW is the mode used to transmit extremely narrow on a band, and is mainly used for morse code communications, as it's too narrow to actually transmit anything more complicated.
+
+Radio's can "hear" satellites. Weather sattelites transmit live images of the earth back that can be listened and downloaded. In fact, a common activity for amateur radio operators is to use a radio to communicate with the ISS. You'll often see people with these massive looking antennas, standing in fields, and speaking to people on the ISS. And you can get a nifty little QSL card if you manage to have a successful contact with someone from the ISS.

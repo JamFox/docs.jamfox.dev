@@ -66,6 +66,12 @@ What to use to glue two materials together: [This to that](https://www.thistotha
 
 [Harper's](https://harpers.org/)
 
+## Learning
+
+[Very Short Introductions](https://academic.oup.com/very-short-introductions) by Oxford
+
+[Essential Knowledge](https://mitpress.mit.edu/series/mit-press-essential-knowledge-series/) by MIT
+
 ## AI tools
 
 There Is An AI For That: [theresanaiforthat.com](https://theresanaiforthat.com/)
